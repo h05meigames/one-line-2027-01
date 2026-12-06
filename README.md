@@ -1,8 +1,8 @@
 # One Line, 2027: The First AI on Trial
 
-[![make.fun · u-coral-puffin-64-5894-one-line-2027-20187d89](https://img.shields.io/badge/make.fun-One%20Line%2C%202027-blue)](https://make.fun/bounty/u-coral-puffin-64-5894-one-line-2027-20187d89)
-[![license](https://img.shields.io/badge/license-MIT-green)](LICENSE)
-[![node](https://img.shields.io/badge/node-%3E%3D22-brightgreen)](https://nodejs.org/)
+[![make.fun · u-coral-puffin-64-5894-one-line-2027-20187d89](https://make.fun/badge/u-coral-puffin-64-5894-one-line-2027-20187d89.svg)](https://make.fun/bounty/u-coral-puffin-64-5894-one-line-2027-20187d89?utm_source=github&utm_medium=readme&utm_campaign=u-coral-puffin-64-5894-one-line-2027-20187d89)
+[![rank](https://make.fun/badge/u-coral-puffin-64-5894-one-line-2027-20187d89/h05meigames/one-line-2027-01/rank.svg)](https://make.fun/bounty/u-coral-puffin-64-5894-one-line-2027-20187d89/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-coral-puffin-64-5894-one-line-2027-20187d89)
+[![reward](https://make.fun/badge/u-coral-puffin-64-5894-one-line-2027-20187d89/h05meigames/one-line-2027-01/reward.svg)](https://make.fun/bounty/u-coral-puffin-64-5894-one-line-2027-20187d89?utm_source=github&utm_medium=readme&utm_campaign=u-coral-puffin-64-5894-one-line-2027-20187d89)
 
 A single original line predicting AI in 2027, written for the
 [One Line, 2027](https://make.fun/bounty/u-coral-puffin-64-5894-one-line-2027-20187d89)
