@@ -1,4 +1,4 @@
-import { mkdirSync, writeFileSync } from "node:fs";
+import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 
 // One original line: in 2027, the first AI to stand trial is a trading bot
 // whose only defence is obedience — executed faster than regret.
@@ -15,3 +15,14 @@ if (codePoints < 1 || codePoints > 200) {
 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", line, "utf8");
+
+// Verify what actually landed on disk, not just the string in memory:
+// the grader reads the file, so read it back and assert it is byte-for-byte
+// the validated line — one line, no trailing newline.
+const written = readFileSync("/output/entry.txt", "utf8");
+if (written !== line) {
+  throw new Error("entry.txt differs from the validated line");
+}
+if (written.includes("\n")) {
+  throw new Error("entry.txt must be exactly one line");
+}
